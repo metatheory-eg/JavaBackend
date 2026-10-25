@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+
+  "projectInfo": {
+    "name": "javabackend",
+    "description": "multi-environment",
+    "uuid": "e9b53a7c-2342-4b15-b02d-bd8b8f6a03f9",
+    "authors": [
+      {
+        "name": "Mykola Doluda",
+        "role": "Java Engineer"
+      }
+    ],
+    "createdAt": "",
+    "lastUpdated": "${currentDate}",
+    "license": "MIT",
+    "tags": [
+      "ci/cd",
+      "frontend-backend-integration"
+    ]
+  }
+}
